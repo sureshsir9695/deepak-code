@@ -1,0 +1,44 @@
+/* h2{
+  color: red;
+} */
+
+/* #sarkari {
+  color: red;
+  background-color: green;
+}
+
+button {
+  background-color: black;
+  color: white;
+  font-weight: 900;
+} */
+
+/* #submit {
+  background-color: green;
+} */
+
+/* .Reset { 
+  background-color: red;
+}
+/* #Hey { 
+  background-color: blueviolet;
+  font-size: 90px;
+}
+/* #tan { 
+  color: white;
+  /* height: 100spx; 
+  background-color: black;
+  font-size: 50px;
+  font-weight: 1000px;
+}*/
+
+h3 {
+  line-height: 50px;
+  line-height: 20;
+  line-height: normal;
+}
+h2 {
+  text-decoration: underline;
+  text-decoration: overline;
+  text-decoration: line-through;
+}
